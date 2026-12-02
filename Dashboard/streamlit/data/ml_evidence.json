@@ -1,0 +1,260 @@
+{
+  "source_notebook": "Priya_ML_Regression_Visualizations.ipynb",
+  "source_sha256": "5fea8a02c25c8b2bd8af8ceec74af690a234f967dfb6a024de2e16775fb59e73",
+  "source_kind": "saved notebook outputs, extracted without rerunning models",
+  "population": 70708,
+  "train_n": 45252,
+  "validation_n": 11314,
+  "development_n": 56566,
+  "test_n": 14142,
+  "selected_model": "Gradient Boosting",
+  "continuous_target": "review_scores_rating",
+  "top_rating_definition": ">= 4.8 observed overall rating",
+  "validation": [
+    {
+      "Model": "Predict the mean (baseline)",
+      "CV R2 (train)": null,
+      "Train R2": 0.0,
+      "Validation R2": -0.0001,
+      "Validation RMSE": 0.4843,
+      "Validation MAE": 0.2984
+    },
+    {
+      "Model": "Ridge (baseline)",
+      "CV R2 (train)": 0.1271,
+      "Train R2": 0.1308,
+      "Validation R2": 0.1444,
+      "Validation RMSE": 0.4479,
+      "Validation MAE": 0.274
+    },
+    {
+      "Model": "Random Forest",
+      "CV R2 (train)": 0.1852,
+      "Train R2": 0.4394,
+      "Validation R2": 0.2163,
+      "Validation RMSE": 0.4287,
+      "Validation MAE": 0.2578
+    },
+    {
+      "Model": "Gradient Boosting",
+      "CV R2 (train)": 0.1934,
+      "Train R2": 0.3683,
+      "Validation R2": 0.2201,
+      "Validation RMSE": 0.4276,
+      "Validation MAE": 0.2565
+    }
+  ],
+  "test": {
+    "Predict the mean": {
+      "R2": 0.0,
+      "RMSE": 0.4807,
+      "MAE": 0.295
+    },
+    "Gradient Boosting (test)": {
+      "R2": 0.2061,
+      "RMSE": 0.4283,
+      "MAE": 0.2542
+    }
+  },
+  "test_top_rating_roc_auc": 0.704,
+  "importance_top12": [
+    {
+      "label": "Host's number of listings",
+      "role": "Fixed or hard to change",
+      "importance": 0.127,
+      "sd": 0.0058
+    },
+    {
+      "label": "Number of reviews (control)",
+      "role": "Control",
+      "importance": 0.0956,
+      "sd": 0.0058
+    },
+    {
+      "label": "Days open (next 365)",
+      "role": "Host can change",
+      "importance": 0.0447,
+      "sd": 0.0033
+    },
+    {
+      "label": "Price (log)",
+      "role": "Host can change",
+      "importance": 0.0407,
+      "sd": 0.0038
+    },
+    {
+      "label": "Number of amenities",
+      "role": "Host can change",
+      "importance": 0.0337,
+      "sd": 0.0024
+    },
+    {
+      "label": "Guests accommodated",
+      "role": "Fixed or hard to change",
+      "importance": 0.0275,
+      "sd": 0.0008
+    },
+    {
+      "label": "Borough",
+      "role": "Fixed or hard to change",
+      "importance": 0.0272,
+      "sd": 0.0064
+    },
+    {
+      "label": "Property type",
+      "role": "Fixed or hard to change",
+      "importance": 0.0162,
+      "sd": 0.0028
+    },
+    {
+      "label": "Minimum nights",
+      "role": "Host can change",
+      "importance": 0.0141,
+      "sd": 0.0024
+    },
+    {
+      "label": "Years as host",
+      "role": "Fixed or hard to change",
+      "importance": 0.0119,
+      "sd": 0.0023
+    },
+    {
+      "label": "Host wrote a profile text",
+      "role": "Host can change",
+      "importance": 0.0069,
+      "sd": 0.0028
+    },
+    {
+      "label": "Maximum nights",
+      "role": "Host can change",
+      "importance": 0.0067,
+      "sd": 0.0013
+    }
+  ],
+  "host_group_importance": [
+    {
+      "group": "Booking rules and availability",
+      "role": "Host can change",
+      "drop": 0.0756,
+      "sd": 0.0055
+    },
+    {
+      "group": "Pricing",
+      "role": "Host can change",
+      "drop": 0.052,
+      "sd": 0.0055
+    },
+    {
+      "group": "Amenities (count + flags)",
+      "role": "Host can change",
+      "drop": 0.0479,
+      "sd": 0.0018
+    },
+    {
+      "group": "Listing page text",
+      "role": "Host can change",
+      "drop": 0.0142,
+      "sd": 0.0031
+    }
+  ],
+  "deciles": [
+    {
+      "decile": 1,
+      "pred": 4.182,
+      "act": 4.204,
+      "top_pct": 37.1,
+      "n": 1415
+    },
+    {
+      "decile": 2,
+      "pred": 4.53,
+      "act": 4.536,
+      "top_pct": 33.0,
+      "n": 1414
+    },
+    {
+      "decile": 3,
+      "pred": 4.626,
+      "act": 4.621,
+      "top_pct": 37.1,
+      "n": 1414
+    },
+    {
+      "decile": 4,
+      "pred": 4.689,
+      "act": 4.682,
+      "top_pct": 44.1,
+      "n": 1414
+    },
+    {
+      "decile": 5,
+      "pred": 4.736,
+      "act": 4.738,
+      "top_pct": 53.3,
+      "n": 1414
+    },
+    {
+      "decile": 6,
+      "pred": 4.772,
+      "act": 4.763,
+      "top_pct": 58.8,
+      "n": 1414
+    },
+    {
+      "decile": 7,
+      "pred": 4.8,
+      "act": 4.805,
+      "top_pct": 64.3,
+      "n": 1414
+    },
+    {
+      "decile": 8,
+      "pred": 4.829,
+      "act": 4.827,
+      "top_pct": 70.3,
+      "n": 1414
+    },
+    {
+      "decile": 9,
+      "pred": 4.859,
+      "act": 4.856,
+      "top_pct": 77.9,
+      "n": 1414
+    },
+    {
+      "decile": 10,
+      "pred": 4.905,
+      "act": 4.905,
+      "top_pct": 87.2,
+      "n": 1415
+    }
+  ],
+  "confusion_matrix": [
+    [
+      4225,
+      1955
+    ],
+    [
+      2962,
+      5000
+    ]
+  ],
+  "classification_cutoff_approx": 4.76,
+  "images": {
+    "training_curves": "assets/ml/training_curves.png",
+    "predicted_actual": "assets/ml/predicted_actual.png",
+    "residuals": "assets/ml/residuals.png",
+    "partial_dependence": "assets/ml/partial_dependence.png",
+    "confusion_precision_recall": "assets/ml/confusion_precision_recall.png",
+    "shap_summary": "assets/ml/shap_summary.png",
+    "shap_waterfall": "assets/ml/shap_waterfall.png"
+  },
+  "limitations": [
+    "Price caps, imputation values and property grouping are calculated before the data split in the source notebook.",
+    "Random listing splits do not ensure that hosts are disjoint across training, validation and test sets.",
+    "Permutation importance is calculated on the validation set for the training-fitted selected estimator; test metrics and SHAP use the final refit.",
+    "The notebook shares saved aggregate results and images, not listing-level predictions or a saved model. Sidebar filters do not recompute ML metrics.",
+    "Associations, feature importance and SHAP explanations do not establish causal effects."
+  ],
+  "precision_note": "Numbers are taken from rounded saved output tables; the top-rating ROC-AUC and classification cutoff are reported to three and two decimal places respectively."
+}

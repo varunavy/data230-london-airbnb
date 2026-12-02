@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+before_*_update_*/
+before_ml_update_*/
+before_visual_update_*/
+.streamlit/secrets.toml
+
+# The repository ignores all data/ folders. Allow only this app's small inputs.
+!data/
+data/*
+!data/dashboard_listings.csv.gz
+!data/ml_evidence.json
+!data/provenance.json
