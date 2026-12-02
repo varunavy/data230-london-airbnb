@@ -1,0 +1,21 @@
+{
+  "source_file": "listings_clean_eda.csv.gz",
+  "source_sha256": "09fc65a37339c93aed886de6435d10d9d041dc9e17e00302d2cfdd194e4a5aec",
+  "extract_sha256": "52bad927c81fa1f9eac5c5a9c67be9da73a983b5c89f897ef4a85e33aa362402",
+  "rows": 70708,
+  "columns": [
+    "id",
+    "neighbourhood_cleansed",
+    "room_type",
+    "availability_365",
+    "number_of_reviews",
+    "calculated_host_listings_count",
+    "top_rating",
+    "n_amenities",
+    "minimum_nights_c",
+    "observed_price_gbp"
+  ],
+  "top_rated": 39635,
+  "missing_observed_price": 22038,
+  "scope": "June 2026 rated listings; deterministic descriptive extract, no ML predictions"
+}
