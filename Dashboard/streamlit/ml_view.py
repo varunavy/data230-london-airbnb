@@ -1,4 +1,4 @@
-"""Display Priya's reported ML evidence. This module does not fit or score a model."""
+"""Display Group 5's reported ML evidence. This module does not fit or score a model."""
 from pathlib import Path
 import json
 import pandas as pd
@@ -15,14 +15,15 @@ ROLE_COLORS = {"Host can change": ORANGE, "Fixed or hard to change": BLUE, "Cont
 def render_ml(style):
     path=ROOT/"data"/"ml_evidence.json"
     if not path.exists():
-        st.warning("Priya's ML evidence file is missing. Restore data/ml_evidence.json from the dashboard update.")
+        st.warning("Group 5's ML evidence file is missing. Restore data/ml_evidence.json from the dashboard update.")
         return
     e=json.loads(path.read_text())
     test=e["test"]["Gradient Boosting (test)"]
     st.subheader("What does the model add beyond the descriptive patterns?")
+    st.markdown("Compare model performance, explore what influences predictions, then connect the results to top-rated listings.")
     st.info("Model scope: the full June rated-listing evaluation sample. Sidebar filters change the descriptive views; "
             "they do not recalculate the results below.")
-    st.caption("Source: Priya’s completed regression notebook · 34 inputs · 45,252 training / 11,314 validation / 14,142 test listings.")
+    st.caption("Source: Group 5’s regression notebook · 34 inputs · 45,252 training / 11,314 validation / 14,142 test listings.")
     m1,m2,m3,m4=st.columns(4)
     m1.metric("Test R²",f"{test['R2']:.3f}",help="Variance explained relative to predicting the test-set mean. This is not classification accuracy.")
     m2.metric("Test MAE",f"{test['MAE']:.3f}",help="Mean absolute prediction error, measured in rating points. Lower is better.")
@@ -74,7 +75,7 @@ def render_ml(style):
         st.caption("Validation set · estimator fitted on the training sample · five permutations. Whiskers show standard deviation across shuffles, not confidence intervals. "
                    "Importance gives magnitude of reliance, not direction, and group importances are not additive shares of explained variance.")
         st.download_button("Download displayed importance table",t.to_csv(index=False).encode(),
-                           file_name="priya_reported_importance.csv",mime="text/csv")
+                           file_name="group5_reported_importance.csv",mime="text/csv")
 
     elif view=="Explain predictions":
         st.markdown("### How does the model arrive at a rating?")
@@ -91,9 +92,9 @@ def render_ml(style):
             st.info("Each dot is a listing. Position shows how a feature contributes to the model output; "
                     "pink/red means a higher feature value and blue means a lower value in this original SHAP figure. "
                     "A dot to the right contributes toward a higher prediction.")
-            st.caption("Original figure from Priya’s notebook, with its own labelled SHAP colour scale. These colours describe feature values, not whether a listing is top-rated. Categorical codes do not imply a meaningful low-to-high ordering.")
+            st.caption("Original figure from Group 5’s notebook, with its own labelled SHAP colour scale. These colours describe feature values, not whether a listing is top-rated. Categorical codes do not imply a meaningful low-to-high ordering.")
         else:
-            st.info("This is one example from Priya’s saved SHAP output, not the listing selected by a sidebar filter. "
+            st.info("This is one example from Group 5’s saved SHAP output, not the listing selected by a sidebar filter. "
                     "The waterfall starts at the model’s reference output and adds feature contributions to explain that example’s prediction.")
         st.caption("These explanations describe the fitted model. They do not establish that changing a feature causes a rating improvement.")
 
@@ -124,4 +125,4 @@ def render_ml(style):
         for text in e['limitations']:st.markdown("- "+text)
         st.caption(e['precision_note'])
         st.code("Notebook SHA-256: "+e['source_sha256'])
-    st.download_button("Download the reported ML evidence",path.read_bytes(),file_name="priya_ml_evidence.json",mime="application/json")
+    st.download_button("Download the reported ML evidence",path.read_bytes(),file_name="group5_ml_evidence.json",mime="application/json")

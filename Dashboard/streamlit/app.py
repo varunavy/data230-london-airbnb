@@ -29,7 +29,7 @@ def cached_data(path, modified):
 
 
 path=Path(os.environ.get("AIRBNB_DASHBOARD_DATA",str(default_data_path()))).expanduser()
-st.caption("DATA230 · GROUP 5 · JUNE 2026 SNAPSHOT · LIGHT BLUE / BLACK LINE v3")
+st.caption("DATA230 · GROUP 5 · JUNE 2026 SNAPSHOT")
 st.title("What distinguishes top-rated London stays?")
 st.markdown("Explore listing patterns, compare similar groups, and connect the findings to the model evidence.")
 if not path.exists():
@@ -149,7 +149,7 @@ with models:
 with methods:
     st.subheader("One snapshot. A clearly defined population.")
     st.markdown("**Source:** Inside Airbnb London, June 2026 snapshot. The original file contains **92,638 listings and 90 columns**, "
-                "with scrape dates from **June 19 to July 1, 2026**. Priya’s cleaned EDA retains **70,708 rated listings**.")
+                "with scrape dates from **June 19 to July 1, 2026**. Group 5’s cleaned EDA retains **70,708 rated listings**.")
     st.markdown("**Target:** an overall rating of **4.8 or higher**. There are **39,635 top-rated listings (56.1%)**. "
                 "The population excludes **21,927 missing ratings and 3 zero ratings**.")
     st.markdown("**Price coverage:** **22,038 rated listings (31.2%)** have no observed price. "
