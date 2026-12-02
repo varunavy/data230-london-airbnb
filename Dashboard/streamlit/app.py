@@ -10,7 +10,13 @@ from analytics import (BLUE, TEAL, ORANGE, load_listings, filter_listings,
 from ml_view import render_ml
 from chart_utils import chart_style as style, rate_chart, add_reference, PLOT_CONFIG, DATA_BLUE, TREND_COLOR
 
-st.set_page_config(page_title="London Airbnb | Rating Explorer", page_icon="🏠", layout="wide")
+from io import BytesIO
+
+# Transparent favicon keeps the browser tab free of a visible icon.
+_TAB_ICON = BytesIO(bytes.fromhex(
+    "89504e470d0a1a0a0000000d49484452000000010000000108060000001f15c4890000000b49444154789c6360000200000500017a5eab3f0000000049454e44ae426082"
+))
+st.set_page_config(page_title="Group5", page_icon=_TAB_ICON, layout="wide")
 st.markdown("""<style>
 .stApp {background:#F7F9FC;}
 .block-container {padding-top:2.2rem; max-width:1480px;}
