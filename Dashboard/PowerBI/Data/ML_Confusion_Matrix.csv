@@ -1,0 +1,5 @@
+﻿Actual,Predicted,Listing_Count
+Not top-rated,Not top-rated,4225
+Not top-rated,Top-rated,1955
+Top-rated,Not top-rated,2962
+Top-rated,Top-rated,5000

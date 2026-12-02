@@ -1,0 +1,13 @@
+﻿Feature,Role,R2_Drop,SD
+Host's number of listings,Fixed or hard to change,0.127,0.0058
+Number of reviews (control),Control,0.0956,0.0058
+Days open (next 365),Host can change,0.0447,0.0033
+Price (log),Host can change,0.0407,0.0038
+Number of amenities,Host can change,0.0337,0.0024
+Guests accommodated,Fixed or hard to change,0.0275,0.0008
+Borough,Fixed or hard to change,0.0272,0.0064
+Property type,Fixed or hard to change,0.0162,0.0028
+Minimum nights,Host can change,0.0141,0.0024
+Years as host,Fixed or hard to change,0.0119,0.0023
+Host wrote a profile text,Host can change,0.0069,0.0028
+Maximum nights,Host can change,0.0067,0.0013
