@@ -1,0 +1,5 @@
+﻿Feature_Group,Role,R2_Drop,SD
+Booking rules and availability,Host can change,0.0756,0.0055
+Pricing,Host can change,0.052,0.0055
+Amenities (count + flags),Host can change,0.0479,0.0018
+Listing page text,Host can change,0.0142,0.0031
